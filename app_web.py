@@ -9,7 +9,9 @@ import os
 app = FastAPI(title="Auditor Inteligente de Eficiencia Energética")
 
 # Configurar la carpeta de plantillas HTML
-templates = Jinja2Templates(directory="templates")
+from pathlib import Path
+BASE_DIR = Path(_file_).resolve().parent
+templates = Jinja2Templates(directory=str(BASE_DIR / "templates"))
 
 # Cargar el modelo de IA
 modelo_ia = None
