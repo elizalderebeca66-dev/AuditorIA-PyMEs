@@ -1,4 +1,7 @@
-streamlit
-scikit-learn
+fastapi
+uvicorn
+jinja2
 pandas
+scikit-learn
 joblib
+python-multipart
