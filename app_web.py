@@ -15,7 +15,7 @@ modelo_ia = None
 if os.path.exists('modelo_consumo_francia.pkl'):
     modelo_ia = joblib.load('modelo_consumo_francia.pkl')
 
-@app.get("/", response_class=HTMLResponse)
+@app.api_route("/", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def home(request: Request):
     # Se pasa la variable request DENTRO del diccionario de contexto
     return templates.TemplateResponse(request=request, name="index.html", context={"resultados": None})
